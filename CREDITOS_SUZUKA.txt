@@ -1,0 +1,29 @@
+SUZUKA INTERNATIONAL RACING COURSE (MIE, JAPAN) — AUTOMOBILISTICA 1
+CRÉDITOS, FONTES GEOGRÁFICAS E LICENÇAS (100% COMPATÍVEL / CC0 / ODbL)
+
+1. TRAÇADO, LARGURAS REAIS, ARQUIBANCADAS, BOXES, PONTES, LAGOS E CIDADE
+   - OpenStreetMap Contributors (ODbL 1.0) — Relation #284570 (Suzuka International Racing Course),
+     larguras oficiais da pista (11–15 m), Pit Lane (8 m), 29 arquibancadas (V1/V2/VIP, A1–Q2),
+     Pit Building, Roda-Gigante (サーキットホイール), 13 lagos/reservatórios e 288 edificações de Suzuka.
+   - Verificação cruzada com bacinger/f1-circuits (jp-1962.geojson — 5.807 m).
+
+2. RELEVO REAL (DEM) E IMAGENS DE SATÉLITE
+   - AWS Open Data / Mapzen Terrarium Elevation Tiles (Zoom 14, desnível real de 43,69 m).
+   - Esri World Imagery Satellite Tiles (Zoom 18 em 8K para o núcleo 2,8 × 2,8 km + Zoom 15 4K para horizonte 8 × 8 km).
+
+3. TEXTURAS PBR 4K/2K BASE (CC0 1.0 Public Domain)
+   - Poly Haven (https://polyhaven.com — Licença CC0 1.0):
+     * asphalt_02 (4K Diffuse, Normal GL, Roughness)
+     * concrete_wall_008 (4K Diffuse, Normal GL, Roughness)
+     * aerial_grass_rock (4K Diffuse, Normal GL, Roughness)
+     * gravel_embedded_concrete (2K Diffuse, Normal GL, Roughness)
+     * corrugated_iron_02 (2K Diffuse, Normal GL, Roughness)
+     * bark_brown_02 (2K Diffuse, Normal GL, Roughness)
+   - Texturas compostas autorais de Suzuka (Grid FIA 1–20, Faixa Quadriculada, Zebras diagonais FIA,
+     placas setoriais de circuito, fachada do Pit Building com 24 garagens iluminadas, telões LED,
+     fachadas japonesas e telhados cerâmicos Kawara 4K PBR).
+
+4. MODELAGEM 3D E RENDERIZAÇÃO
+   - Montagem nativa, iluminação Nishita Sky (Cycles GI) e validação visual no Blender 4.0.2.
+   - Empacotamento glTF 2.0 padrão (sem extensões proprietárias), escala 1 u = 1 m, origem compartilhada (0, 0, 0),
+     eixo Y-up compatível nativamente com Automobilística 1 (Three.js / WebGPU / Unity / Godot / Unreal).
